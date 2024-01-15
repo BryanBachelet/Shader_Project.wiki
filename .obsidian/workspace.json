@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "06ffcc1fc069a339",
+        "id": "5c99ecd9ed768b78",
         "type": "tabs",
         "children": [
           {
-            "id": "3a4ad8a05794eb64",
+            "id": "3bda2fc94c430aa6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Shader Knowledge.md",
+                "file": "Unity Shader.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Shader Knowledge.md",
+                "file": "Unity Shader.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Shader Knowledge.md",
+                "file": "Unity Shader.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Shader Knowledge.md"
+                "file": "Unity Shader.md"
               }
             }
           }
@@ -146,11 +146,17 @@
       "command-palette:Ouvrir la palette de commandes": false
     }
   },
-  "active": "3a4ad8a05794eb64",
+  "active": "3bda2fc94c430aa6",
   "lastOpenFiles": [
-    "Images/opengles_20_pipeline.gif",
-    "Home.md",
     "Shader Knowledge.md",
+    "Unity Shader.md",
+    "Home.md",
+    "Sans titre",
+    "Sans titre.canvas",
+    "README.md",
+    "2023-11-27.md",
+    "Images/pipeline-detail.png",
+    "Images/opengles_20_pipeline.gif",
     "Images/opengles_1x_pipeline.gif",
     "Images",
     "Nouveau dossier"
